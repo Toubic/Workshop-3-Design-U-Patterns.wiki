@@ -25,7 +25,7 @@ They controller is dependent on the view and not vice versa. Which means it easi
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
-Yes added as a concrete strategy to the already existing and relevant strategy "IHitStrategy" according to the structure of the strategy pattern [5]. Missing a realization relationship in the class diagram though.
+Yes they added as a concrete strategy to the already existing and relevant strategy "IHitStrategy" according to the structure of the strategy pattern [5]. Missing a realization relationship in the class diagram though.
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
 
