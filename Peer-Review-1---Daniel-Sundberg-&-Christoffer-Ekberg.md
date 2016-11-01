@@ -10,6 +10,8 @@ Not really.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction?
 
+No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` 
+
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
