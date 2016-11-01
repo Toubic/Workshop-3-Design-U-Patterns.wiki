@@ -29,7 +29,7 @@ Yes they added a concrete strategy to the already existing and relevant strategy
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
 
-Yes it is implemented the same manner as the example for the strategy pattern given in the startup code for the American or International game strategy. Missing an association in the class diagram though.
+It is implemented in the same manner as the example for the strategy pattern given in the startup code for the American or International game strategy. Missing an association in the class diagram though.
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
