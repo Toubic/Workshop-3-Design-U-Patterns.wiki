@@ -25,7 +25,11 @@ They controller is dependent on the view and not vice versa. Which means it easi
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
+Yes it is implemented the same way as the example for the strategy pattern given in the startup code for American or International game strategy. Missing some relationships in the class diagram though.
+
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
+
+As well implemented well as the example for the strategy pattern given in the startup code for American or International game strategy. Missing an association in the class diagram though.
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
