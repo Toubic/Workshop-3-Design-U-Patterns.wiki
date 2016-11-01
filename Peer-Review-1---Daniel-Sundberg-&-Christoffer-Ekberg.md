@@ -37,6 +37,8 @@ Yes and the solution is placed in the same class where the dublicate code is.
 
 ## Is the Observer Pattern correctly implemented?
 
+The Observer pattern is correctly implemented with the controller as the subscriber using an interface and the player as the "publisher object" [6, p.631]
+
 ## Is the class diagram updated to reflect the changes?
 
 No as mentioned earlier on in this review there are some relationships missing in the class diagram.
@@ -60,4 +62,4 @@ No as mentioned earlier on in this review there are some relationships missing i
 5. Strategy_Pattern_in_UML.png
 , 2013-10-04, https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png
 
-1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
+6. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
