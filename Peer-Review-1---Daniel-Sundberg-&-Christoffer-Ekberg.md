@@ -15,7 +15,7 @@ No, they missed the association in the class diagram between the "Dealer" and "I
 Also they missed the realization relationship between "Soft17HitStrategy" and "IHitStrategy" ```class Soft17HitStrategy : IHitStrategy``` [1]
 
 ![Missed realtionships](http://i.imgur.com/Jl69pxX.png)
-*Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2] 
+*Selective screenshot taken 2016-11-01 from "class-diagram-simplified.pdf"* [2] 
 
 There is another diagram in the source code but since the first one is referred to as "Simplifed Class Diagram with changes" [3] I take for granted that this diagram contains all changes.
 
