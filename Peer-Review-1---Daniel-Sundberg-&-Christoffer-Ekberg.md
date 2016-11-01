@@ -25,11 +25,11 @@ They controller is dependent on the view and not vice versa. Which means it easi
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
-Yes it is implemented the same way as the example for the strategy pattern given in the startup code for American or International game strategy. Missing some relationships in the class diagram though.
+Yes added as a concrete strategy to the already existing and relevant strategy "IHitStrategy" according to the structure of the strategy pattern [5]. Missing a realization relationship in the class diagram though.
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
 
-As well implemented well as the example for the strategy pattern given in the startup code for American or International game strategy. Missing an association in the class diagram though.
+Yes it is implemented the same way as the example for the strategy pattern given in the startup code for American or International game strategy. Missing an association in the class diagram though.
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
@@ -52,5 +52,8 @@ As well implemented well as the example for the strategy pattern given in the st
 
 4. Ohlsson T., GRASP
 , 2016-11-01, https://docs.google.com/presentation/d/1B3AIYqpmbrknUceyD0zOF3RbHnoiY_gN2GiG5xGMWq4/edit#slide=id.p
+
+5. Strategy_Pattern_in_UML.png
+, 2013-10-04, https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
