@@ -13,7 +13,7 @@ Not really.
 No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` [1]
 
 ![Missed association](http://i.imgur.com/Jl69pxX.png)
-*Screenshot from "class-diagram-simplified.pdf"*
+*Screenshot from "class-diagram-simplified.pdf"* [2]
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
