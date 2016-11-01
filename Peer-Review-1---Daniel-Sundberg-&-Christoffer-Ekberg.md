@@ -13,7 +13,9 @@ Not really.
 No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` [1]
 
 ![Missed association](http://i.imgur.com/Jl69pxX.png)
-*Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2]
+*Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2] ```class Soft17HitStrategy : IHitStrategy``` [1]
+
+Also they missed the realization relationship between "Soft17HitStrategy" and "IHitStrategy" 
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
@@ -31,8 +33,8 @@ No, they missed the association in the class diagram between the "Dealer" and "I
 
 ## References:
 
-1. ce222pc., Dealer.cs
-, 2016-10-24, https://github.com/ce222pc/1dv607-workshop3/blob/master/BlackJack/model/Dealer.cs
+1. ce222pc, BlackJack
+, 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/tree/master/BlackJack
 
 2. ce222pc., class-diagram-simplified.pdf
 , 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/blob/master/BlackJack/documentation/class-diagram-simplified.pdf
