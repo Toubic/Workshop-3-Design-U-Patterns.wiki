@@ -17,6 +17,8 @@ Also they missed the realization relationship between "Soft17HitStrategy" and "I
 ![Missed realtionships](http://i.imgur.com/Jl69pxX.png)
 *Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2] 
 
+There is another diagram in the source code but since the first one is referred to as "Simplifed Class Diagram with changes" [3] I take for granted that this diagram contains all changes.
+
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
@@ -33,10 +35,13 @@ Also they missed the realization relationship between "Soft17HitStrategy" and "I
 
 ## References:
 
-1. ce222pc, BlackJack
+1. Ekberg C., BlackJack
 , 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/tree/master/BlackJack
 
-2. ce222pc., class-diagram-simplified.pdf
+2. Ekberg C., class-diagram-simplified.pdf
 , 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/blob/master/BlackJack/documentation/class-diagram-simplified.pdf
+
+3. Sundberg D., README.md
+, 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/blob/master/README.md
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
