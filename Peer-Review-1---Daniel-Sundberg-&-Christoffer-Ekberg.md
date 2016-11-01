@@ -33,6 +33,8 @@ Yes it is implemented the same manner as the example for the strategy pattern gi
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
+Yes and the solution is placed in the same class where the dublicate code is.
+
 ## Is the Observer Pattern correctly implemented?
 
 ## Is the class diagram updated to reflect the changes?
