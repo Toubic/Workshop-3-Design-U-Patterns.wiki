@@ -10,7 +10,7 @@ Not really.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction?
 
-No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` 
+No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` [1]
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
@@ -27,5 +27,8 @@ No, they missed the association in the class diagram between the "Dealer" and "I
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
 ## References:
+
+1. ce222pc., Dealer.cs
+, 2016-10-24, https://github.com/ce222pc/1dv607-workshop3/blob/master/BlackJack/model/Dealer.cs
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
