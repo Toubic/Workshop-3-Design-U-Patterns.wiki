@@ -21,6 +21,8 @@ There is another diagram in the source code but since the first one is referred 
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
+They controller is dependent on the view and not vice versa. Which means it easier to reuse the views which is a good thing. However they added an extra dependency from the controller to view with an constant class for options. Which increases the coupling from the controller and makes the controller harder to reuse. [4, s.12] 
+
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
@@ -43,5 +45,8 @@ There is another diagram in the source code but since the first one is referred 
 
 3. Sundberg D., README.md
 , 2016-10-28, https://github.com/ce222pc/1dv607-workshop3/blob/master/README.md
+
+4. Ohlsson T., GRASP
+, 2016-11-01, https://docs.google.com/presentation/d/1B3AIYqpmbrknUceyD0zOF3RbHnoiY_gN2GiG5xGMWq4/edit#slide=id.p
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
