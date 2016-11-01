@@ -2,7 +2,11 @@
 
 ## Try to compile/use the source code provided. Can you get it up and running? Is anything problematic?
 
+I can run the application and it works as expected. 
+
 ## Test the runnable version of the application in a realistic way. Note any problems/bugs.
+
+Not really.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction?
 
