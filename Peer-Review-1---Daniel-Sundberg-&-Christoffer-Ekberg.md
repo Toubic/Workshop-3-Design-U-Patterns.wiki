@@ -13,9 +13,9 @@ Not really.
 No, they missed the association in the class diagram between the "Dealer" and "IGameWinnerStrategy" in ```private rules.IGameWinnerStrategy m_winnerStrategy;``` [1]
 
 ![Missed association](http://i.imgur.com/Jl69pxX.png)
-*Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2] ```class Soft17HitStrategy : IHitStrategy``` [1]
+*Selective screenshot 2016-11-01 from "class-diagram-simplified.pdf"* [2] 
 
-Also they missed the realization relationship between "Soft17HitStrategy" and "IHitStrategy" 
+Also they missed the realization relationship between "Soft17HitStrategy" and "IHitStrategy" ```class Soft17HitStrategy : IHitStrategy``` [1]
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
