@@ -39,6 +39,8 @@ Yes and the solution is placed in the same class where the dublicate code is.
 
 ## Is the class diagram updated to reflect the changes?
 
+No as mentioned earlier on in this review there are some relationships missing in the class diagram.
+
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
 ## References:
