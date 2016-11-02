@@ -22,7 +22,7 @@ Soft17 is implemented correctly as a concrete strategy to the already existing "
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
 
-It is implemented correctly in the same way as the example for the strategy pattern given in the startup code for the American or International game strategy.
+It is implemented correctly in the same way as the example for the strategy pattern given in the startup code for the American and International game strategy.
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
