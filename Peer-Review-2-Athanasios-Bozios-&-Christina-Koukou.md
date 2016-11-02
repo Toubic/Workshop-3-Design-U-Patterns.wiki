@@ -33,7 +33,12 @@ The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
 
 ## Is the Observer Pattern correctly implemented?
 
-Yes the pattern is correctly implemented with the controller as the subscriber using an interface and the "Dealer" class as the "publisher object" [3, p.631]
+Yes the pattern is implemented with the controller as the subscriber using an interface and the "Dealer" class as the "publisher object" [3, p.631]. However they could have encapsulated the code ```for (ICardDrawnObserver obs : m_subscribers) {
+
+					obs.CardDrawn(c);
+				}``` in the "Dealer" class in a "notifyObservers" kind of way:
+
+![notifyObservers](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Observer.svg/854px-Observer.svg.png)
 
 ## Is the class diagram updated to reflect the changes?
 
@@ -52,3 +57,6 @@ After removing some more duplicate code and updating the class diagram with the 
 , 2013-10-04, https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png
 
 3. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
+
+4. 854px-Observer.svg.png
+, 2013-10-31, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Observer.svg/854px-Observer.svg.png
