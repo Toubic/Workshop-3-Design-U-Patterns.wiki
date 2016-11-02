@@ -33,6 +33,8 @@ The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
 
 ## Is the Observer Pattern correctly implemented?
 
+Yes the pattern is correctly implemented with the controller as the subscriber using an interface and the "Dealer" class as the "publisher object" [3, p.631]
+
 ## Is the class diagram updated to reflect the changes?
 
 ## Do you think the design/implementation has passed the grade 2 criteria?
@@ -45,4 +47,4 @@ The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
 2. Strategy_Pattern_in_UML.png
 , 2013-10-04, https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png
 
-1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
+3. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
