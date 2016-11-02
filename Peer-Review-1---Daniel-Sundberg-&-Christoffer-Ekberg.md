@@ -21,7 +21,7 @@ There is another diagram in the source code but since the first one is referred 
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
-They controller is dependent on the view and not vice versa. Which means it easier to reuse the views which is a good thing. However they added an extra dependency from the controller to view with an constant class for options. Which increases the coupling from the controller and makes the controller harder to reuse according to "Low Coupling" [4, s.12]. 
+They controller is dependent on the view and not vice versa. Which means it easier to reuse the views which is a good thing. However they added an extra dependency from the controller to view to an constant class for options. Which increases the coupling from the controller and makes the controller harder to reuse according to "Low Coupling" [4, s.12]. 
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
