@@ -45,7 +45,7 @@ No as mentioned earlier on in this review there are some relationships missing i
 
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
-I think the class diagram should be updated with all relationships for the changes made. Other than that I think this submission passed the grade 2 criteria. 
+I think the class diagram should be updated with all relationships for the changes made. Other than that I think this submission has passed the grade 2 criteria. 
 
 ## References:
 
