@@ -36,7 +36,7 @@ The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
 Yes the pattern is implemented with the controller as the subscriber using an interface and the "Dealer" class as the "publisher object" [3, p.631]. However they could have encapsulated the code ```for (ICardDrawnObserver obs : m_subscribers) { obs.CardDrawn(c); }``` in the "Dealer" class in a "notifyObservers" kind of way:
 
 ![notifyObservers](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Observer.svg/854px-Observer.svg.png)
-
+*[4]*
 ## Is the class diagram updated to reflect the changes?
 
 Except for the missing dependency between the "Player" and the "Deck", yes.
