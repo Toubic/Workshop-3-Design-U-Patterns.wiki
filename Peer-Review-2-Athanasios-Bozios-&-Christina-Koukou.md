@@ -14,6 +14,8 @@ Yes the implementation conforms to the diagram.
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
+Controller is dependent on the view with "Low Coupling" [4, s.12] which is good for the reuse purpose of the view.
+
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
 ## Is the Strategy Pattern used correctly for the variations of who wins the game?
@@ -27,5 +29,8 @@ Yes the implementation conforms to the diagram.
 ## Do you think the design/implementation has passed the grade 2 criteria?
 
 ## References:
+
+1. Ohlsson T., GRASP
+, 2016-11-01, https://docs.google.com/presentation/d/1B3AIYqpmbrknUceyD0zOF3RbHnoiY_gN2GiG5xGMWq4/edit#slide=id.p
 
 1. Larman C., Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development, Third Edition, 2004-10-20, https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
