@@ -26,6 +26,11 @@ It is implemented correctly in the same way as the example for the strategy patt
 
 ## Is the duplicate code removed from everywhere and put in a place that does not add any dependencies (What class already knows about cards and the deck)? Are interfaces updated to reflect the change?
 
+The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
+			for (ICardDrawnObserver obs : m_subscribers) {
+				obs.CardDrawn(c);
+			}``` is not removed in the "Dealer" class. In the "AmericanNewGameStrategy" and "InternationalNewGameStrategy" the duplicate code is taken cared of fine with "TakeCardFromDeck".
+
 ## Is the Observer Pattern correctly implemented?
 
 ## Is the class diagram updated to reflect the changes?
