@@ -6,6 +6,8 @@ The application runs and works as expected.
 
 ## Test the runnable version of the application in a realistic way. Note any problems/bugs.
 
+Not that I noticed.
+
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction?
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
