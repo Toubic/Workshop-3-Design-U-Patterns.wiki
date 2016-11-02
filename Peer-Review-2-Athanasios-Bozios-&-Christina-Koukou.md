@@ -37,7 +37,11 @@ Yes the pattern is correctly implemented with the controller as the subscriber u
 
 ## Is the class diagram updated to reflect the changes?
 
+Except for the missing dependency between the "Player" and the "Deck", yes.
+
 ## Do you think the design/implementation has passed the grade 2 criteria?
+
+After removing some more duplicate code and updating the class diagram with the missing relationship between the "Player" and the "Deck" I think this submission will pass the grade 2 criteria.
 
 ## References:
 
