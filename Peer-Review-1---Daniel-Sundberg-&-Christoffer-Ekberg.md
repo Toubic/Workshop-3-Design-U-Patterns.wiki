@@ -37,7 +37,7 @@ Yes and the solution is placed in the same class where the dublicate code is.
 
 ## Is the Observer Pattern correctly implemented?
 
-The Observer pattern is correctly implemented with the controller as the subscriber using an interface and the player as the "publisher object" [6, p.631]
+The Observer pattern is correctly implemented with the controller as the subscriber using an interface and the "Player" class as the "publisher object" [6, p.631]
 
 ## Is the class diagram updated to reflect the changes?
 
