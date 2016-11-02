@@ -14,7 +14,7 @@ Yes the implementation conforms to the diagram except for one missing relationsh
 
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
-Controller is dependent on the view with "Low Coupling" [4, s.12] which is good for the reuse purpose of the view.
+Controller is dependent on the view with "Low Coupling" [1, s.12] which is good for the reuse purpose of the view.
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
 
