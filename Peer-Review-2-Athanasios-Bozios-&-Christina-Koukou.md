@@ -29,7 +29,7 @@ It is implemented correctly in the same way as the example for the strategy patt
 The duplicate code ```Card c = a_player.TakeCardFromDeck(m_deck);
 			for (ICardDrawnObserver obs : m_subscribers) {
 				obs.CardDrawn(c);
-			}``` is not removed in the "Dealer" class. In the "AmericanNewGameStrategy" and "InternationalNewGameStrategy" the duplicate code is taken cared of fine with "TakeCardFromDeck".
+			}``` is not removed in the "Dealer" class. In the "AmericanNewGameStrategy" and "InternationalNewGameStrategy" the duplicate code is taken cared of with ```public Card TakeCardFromDeck(Deck a_deck)``` in the "Player" class. Doing it this way adds a dependency from the "Player" to the "Deck" class.
 
 ## Is the Observer Pattern correctly implemented?
 
