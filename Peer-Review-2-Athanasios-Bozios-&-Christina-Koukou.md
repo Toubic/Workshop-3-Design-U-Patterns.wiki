@@ -10,6 +10,8 @@ Not that I noticed.
 
 ## Does the implementation and diagrams conform (do they show the same thing)? Are there any missing relations? Relations in the wrong direction?
 
+Yes the implementation conforms to the diagram.
+
 ## Is the dependency between controller and view handled? How? Good? Bad?
 
 ## Is the Strategy Pattern used correctly for the rule variant Soft17?
