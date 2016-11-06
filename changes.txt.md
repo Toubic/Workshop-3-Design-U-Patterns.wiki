@@ -1,5 +1,8 @@
 ## Changes - Feedback 1 - Peer review on Tobias Johansson (tj22fe) By Fredriks Group:
 
+Removed duplication in "AmericanNewGameStrategy" & "InternationalNewGameStrategy" classes.
+
+"Duplicated code has not been removed in the international rule and the american rule classes which can just call the method in the dealer class."
 
 ## References:
 
