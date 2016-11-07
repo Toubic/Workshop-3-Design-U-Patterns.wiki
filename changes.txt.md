@@ -16,6 +16,10 @@
 
 "It should be a message sent from the model to the controller which handles the view and view redraw with a pause in between. Not the controller just calling a method notifying everyone that a card has been dealt, this is getting you unwanted and unnecessary dependencies." [1]
 
+* Removed string dependency.
+
+"The hidden dependency does still exist in the get input method." [1]
+
 ## References:
 
 1. Sundberg D. & Ekberg C., Peer review on Tobias Johansson (tj22fe)
