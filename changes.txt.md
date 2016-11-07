@@ -4,7 +4,7 @@
 
 "Duplicated code has not been removed in the international rule and the american rule classes which can just call the method in the dealer class." [1]
 
-* Fix soft seventeen rule to apply to one ace.
+* Fixed soft seventeen rule to apply to one ace.
 
 "The soft17 rule is not going to work because of the fact that they don’t check if there are one or several aces. In soft 17 rule the soft hand can only contain one ace and either the combination of ace + 6, ace + 3 + 3, ace + 2 + 2 +2 and so on. If there are two aces or value higher than 6 then it is considered as a hard hand." [1]
 
