@@ -8,6 +8,10 @@
 
 "The soft17 rule is not going to work because of the fact that they don’t check if there are one or several aces. In soft 17 rule the soft hand can only contain one ace and either the combination of ace + 6, ace + 3 + 3, ace + 2 + 2 +2 and so on. If there are two aces or value higher than 6 then it is considered as a hard hand." [1]
 
+* Put the observer pattern inside the MVC.
+
+"The observer pattern is located outside of the model package that goes against the whole MVC principle." [1]
+
 ## References:
 
 1. Sundberg D. & Ekberg C., Peer review on Tobias Johansson (tj22fe)
