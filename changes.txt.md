@@ -1,18 +1,18 @@
 ## Changes - Feedback 1 - Peer review on Tobias Johansson (tj22fe) By Fredriks Group:
 
-* Removed duplication in "AmericanNewGameStrategy" & "InternationalNewGameStrategy" classes.
+* Removed duplication in "AmericanNewGameStrategy" & "InternationalNewGameStrategy" classes because it is not needed.
 
-"Duplicated code has not been removed in the international rule and the american rule classes which can just call the method in the dealer class."
+"Duplicated code has not been removed in the international rule and the american rule classes which can just call the method in the dealer class." [1]
 
 * Fix soft seventeen rule to apply to one ace.
 
 "The soft17 rule is not going to work because of the fact that they don’t check if there are one or several aces. In soft 17 rule the soft hand can only contain one ace and either the combination of ace + 6, ace + 3 + 3, ace + 2 + 2 +2 and so on. If there are two aces or value higher than 6 then it is considered as a hard hand." [1]
 
-* Put the observer pattern inside the MVC.
+* Put the observer pattern inside the MVC so it is a part of the MVC.
 
 "The observer pattern is located outside of the model package that goes against the whole MVC principle." [1]
 
-* Changed what is the subject and the subscriber in the observer pattern.
+* Changed what is the subject and the subscriber in the observer pattern for it was reversed.
 
 "It should be a message sent from the model to the controller which handles the view and view redraw with a pause in between. Not the controller just calling a method notifying everyone that a card has been dealt, this is getting you unwanted and unnecessary dependencies." [1]
 
