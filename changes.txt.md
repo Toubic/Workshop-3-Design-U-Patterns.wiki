@@ -22,7 +22,7 @@
 
 ## Passing Grade fixes
 
-* Menu options defined in the view instead of the controller. These options are then used in the controller:
+* Menu options defined in the view instead of the controller. These options are then used in the controller.
 
 "Tanken är att menyalternativ ska definieras i View och endast användas i Controller. Fixa till detta och lämna in en ny version." [2]
 
