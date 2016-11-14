@@ -20,7 +20,15 @@
 
 "The hidden dependency does still exist in the get input method." [1]
 
+## Passing Grade fixes
+
+* Menu options defined in the view instead of controller.
+
+"Tanken är att menyalternativ ska definieras i View och endast användas i Controller. Fixa till detta och lämna in en ny version." [2]
+
 ## References:
 
 1. Sundberg D. & Ekberg C., Peer review on Tobias Johansson (tj22fe)
 By Fredriks Group, 2016-11-01, https://docs.google.com/document/d/10OCI6y_rj7jCQdh5iT4xdyPHAGrHmUiOxkOkplU2nT4/edit?usp=sharing
+
+2. Hagelbäck J., Feedback Workshop 3(personal communication), 2016-11-09
